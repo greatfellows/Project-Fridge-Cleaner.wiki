@@ -1,5 +1,8 @@
 Meet our Team!
-
+Benjamin Clark-
+Hanna Alemu-
+Elle Young- 
+Eric Huang-
 
 
 
